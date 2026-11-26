@@ -1,0 +1,23 @@
+# Core deep learning
+torch>=2.3.0
+torchvision>=0.18.0
+
+# YOLOv8
+ultralytics>=8.2.0
+
+# COCO-format annotations / evaluation (Faster R-CNN)
+pycocotools>=2.0.7
+
+# Dataset download from Kaggle
+kagglehub>=0.2.5
+
+# Data handling / numerics
+numpy>=1.26.0
+pandas>=2.2.0
+
+# Image I/O and processing
+Pillow>=10.3.0
+opencv-python>=4.9.0
+
+# Plotting
+matplotlib>=3.8.0
